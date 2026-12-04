@@ -1,5 +1,7 @@
 # bom-compare
 
+[![ci](https://github.com/andrew-myers-collab/bom-compare/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/bom-compare/actions/workflows/ci.yml)
+
 When a bill of material (BOM) changes between two revisions, people compare spreadsheets by eye. They miss quantity changes deep in the structure, shared parts that change in two places, and cost effects at the top level. `bom-compare` reads two snapshots of a multi-level BOM and its item master. It lists added, removed, and changed lines and items, shows where-used paths, compares extended quantities and cost roll-ups, and finds cycles that make a structure impossible to explode. It lists differences only. It is not a change record and it does not approve a change.
 
 ## Quick start
